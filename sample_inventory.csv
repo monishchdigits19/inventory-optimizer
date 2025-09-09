@@ -1,0 +1,11 @@
+item_id,item_name,category,current_stock,monthly_sales,unit_cost,lead_time_days,safety_stock
+SKU-001,Premium Notebook,Stationery,120,80,2.5,10,30
+SKU-002,Gel Pen Blue,Stationery,400,300,0.6,7,100
+SKU-003,Desk Chair,Furniture,25,12,55.0,20,8
+SKU-004,LED Desk Lamp,Electronics,40,20,18.0,14,10
+SKU-005,Sticky Notes,Stationery,250,220,0.4,5,60
+SKU-006,Wireless Mouse,Electronics,35,28,12.0,12,12
+SKU-007,Filing Cabinet,Furniture,12,6,95.0,30,6
+SKU-008,Printer Paper A4,Stationery,600,500,0.05,6,150
+SKU-009,USB-C Cable,Electronics,85,60,3.2,9,20
+SKU-010,Office Desk,Furniture,10,5,120.0,25,5
